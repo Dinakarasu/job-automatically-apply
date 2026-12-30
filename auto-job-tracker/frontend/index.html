@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoJob Pulse — Dinakarasu S</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-dot"></div>
+      <div>
+        <h1>AutoJob Pulse</h1>
+        <p id="profile-subtitle">Dinakarasu S · Core Java / J2EE · Chennai</p>
+      </div>
+    </div>
+    <div class="actions">
+      <button class="btn primary" id="btn-scan">Scan Job Boards Now</button>
+      <button class="btn secondary" id="btn-sync">Sync Email / LinkedIn / Naukri</button>
+      <button class="btn ghost" id="btn-push">Test Mobile Push</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="stats-grid">
+      <div class="stat-card">
+        <span class="label">Jobs Monitored</span>
+        <strong id="stat-total">0</strong>
+      </div>
+      <div class="stat-card verified">
+        <span class="label">Verified Companies</span>
+        <strong id="stat-verified">0</strong>
+      </div>
+      <div class="stat-card applied">
+        <span class="label">Applied Today</span>
+        <strong id="stat-applied-today">0</strong>
+      </div>
+      <div class="stat-card interview">
+        <span class="label">Interviews / Shortlists</span>
+        <strong id="stat-interviews">0</strong>
+      </div>
+    </section>
+
+    <section class="layout-two-col">
+      <div class="panel">
+        <div class="panel-header">
+          <h2>Live Job Feed & Trust Filter</h2>
+          <div class="filters">
+            <select id="filter-trust">
+              <option value="">All Trust Levels</option>
+              <option value="VERIFIED">Verified Only</option>
+              <option value="CAUTION">Caution</option>
+              <option value="BLOCKED">Blocked (Scam Risk)</option>
+            </select>
+            <select id="filter-status">
+              <option value="">All Statuses</option>
+              <option value="DISCOVERED">Discovered</option>
+              <option value="APPLIED">Applied</option>
+              <option value="READY_FOR_MANUAL">Manual Needed</option>
+              <option value="SHORTLISTED">Shortlisted</option>
+              <option value="INTERVIEW">Interview</option>
+              <option value="REJECTED">Rejected</option>
+            </select>
+          </div>
+        </div>
+        <div id="jobs-list" class="jobs-list">
+          <div class="empty">Click "Scan Job Boards Now" to fetch live roles matching your Java/J2EE resume.</div>
+        </div>
+      </div>
+
+      <aside class="panel">
+        <div class="panel-header">
+          <h2>Unified Status Feed</h2>
+          <span class="pill">Email · LinkedIn · Naukri</span>
+        </div>
+        <div id="events-list" class="events-list">
+          <div class="empty">No status emails synced yet. Configure Gmail App Password in .env and click Sync.</div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

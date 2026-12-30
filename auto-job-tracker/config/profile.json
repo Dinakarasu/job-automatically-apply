@@ -1,0 +1,78 @@
+{
+  "personal": {
+    "full_name": "Dinakarasu S",
+    "email": "ddinakarasu2001@gmail.com",
+    "phone": "8098825272",
+    "location": "Chennai, Tamil Nadu, India",
+    "linkedin": "https://www.linkedin.com/in/dinakarasu-s",
+    "github": "https://github.com/Dinakarasu",
+    "portfolio": "https://dinakarasu.github.io/Portfolio/",
+    "resume_filename": "Dinakarasu S_2022_B.E(ECE) java.pdf"
+  },
+  "education": {
+    "degree": "B.E (ECE)",
+    "college": "Mahendra Engineering College, Namakkal, Tamil Nadu",
+    "graduation_year": 2022,
+    "cgpa": 7.92,
+    "certification": "Core Java and Advanced Java (J2EE) - Besant Technologies, Chennai (May 2023)"
+  },
+  "skills": [
+    "Core Java",
+    "Java",
+    "Advanced Java",
+    "J2EE",
+    "Servlets",
+    "JSP",
+    "JDBC",
+    "HTML",
+    "CSS",
+    "MySQL",
+    "Oracle MySQL",
+    "GitHub",
+    "Eclipse",
+    "MySQL Workbench",
+    "OOP",
+    "Collections Framework",
+    "Apache Tomcat",
+    "SDLC",
+    "SQL",
+    "Web Development"
+  ],
+  "target_roles": [
+    "Java Developer",
+    "Junior Java Developer",
+    "Software Developer",
+    "Software Engineer",
+    "Backend Developer",
+    "Full Stack Java Developer",
+    "Trainee Software Engineer",
+    "Graduate Engineer Trainee"
+  ],
+  "preferred_locations": [
+    "Chennai",
+    "Bengaluru",
+    "Bangalore",
+    "Hyderabad",
+    "Pune",
+    "Remote",
+    "India"
+  ],
+  "preferences": {
+    "min_match_score": 60,
+    "min_trust_score": 70,
+    "auto_apply_enabled": false,
+    "daily_apply_limit": 20,
+    "exclude_keywords": [
+      "senior",
+      "lead",
+      "principal",
+      "architect",
+      "manager",
+      "5+ years",
+      "7+ years",
+      "10+ years",
+      "unpaid",
+      "registration fee"
+    ]
+  }
+}
