@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoJob Pulse — Dinakarasu S</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-dot"></div>
+      <div>
+        <h1>AutoJob Pulse</h1>
+        <p>Dinakarasu S · Core Java / J2EE · Chennai · <span id="last-updated">Loading...</span></p>
+      </div>
+    </div>
+    <div class="actions">
+      <button class="btn primary" id="btn-live-scan">Live Scan Now</button>
+      <button class="btn secondary" id="btn-notify">Enable Browser Alerts</button>
+      <button class="btn ghost" id="btn-export">Export Tracker JSON</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="stats-grid">
+      <div class="stat-card">
+        <span class="label">Jobs Monitored</span>
+        <strong id="stat-total">0</strong>
+      </div>
+      <div class="stat-card verified">
+        <span class="label">Verified Companies</span>
+        <strong id="stat-verified">0</strong>
+      </div>
+      <div class="stat-card applied">
+        <span class="label">Applied</span>
+        <strong id="stat-applied">0</strong>
+      </div>
+      <div class="stat-card interview">
+        <span class="label">Interviews / Shortlists</span>
+        <strong id="stat-interviews">0</strong>
+      </div>
+    </section>
+
+    <section class="layout-two-col">
+      <div class="panel">
+        <div class="panel-header">
+          <h2>Live Job Feed &amp; Trust Filter</h2>
+          <div class="filters">
+            <select id="filter-trust">
+              <option value="">All Trust Levels</option>
+              <option value="VERIFIED">Verified Only</option>
+              <option value="CAUTION">Caution</option>
+              <option value="BLOCKED">Blocked (Scam Risk)</option>
+            </select>
+            <select id="filter-status">
+              <option value="">All Statuses</option>
+              <option value="DISCOVERED">Discovered</option>
+              <option value="APPLIED">Applied</option>
+              <option value="SHORTLISTED">Shortlisted</option>
+              <option value="INTERVIEW">Interview</option>
+              <option value="OFFER">Offer</option>
+              <option value="REJECTED">Rejected</option>
+            </select>
+          </div>
+        </div>
+        <div id="jobs-list" class="jobs-list">
+          <div class="empty">Loading jobs... Click "Live Scan Now" to fetch fresh Java/J2EE roles immediately.</div>
+        </div>
+      </div>
+
+      <aside class="panel">
+        <div class="panel-header">
+          <h2>Status Log (Email · LinkedIn · Naukri)</h2>
+        </div>
+        <form id="event-form" class="event-form">
+          <select id="ev-source" required>
+            <option value="LinkedIn">LinkedIn</option>
+            <option value="Naukri">Naukri</option>
+            <option value="Email">Email</option>
+          </select>
+          <input id="ev-company" type="text" placeholder="Company name (e.g., Zoho)" required />
+          <select id="ev-status" required>
+            <option value="APPLIED">Applied</option>
+            <option value="SHORTLISTED">Shortlisted</option>
+            <option value="INTERVIEW">Interview</option>
+            <option value="OFFER">Offer</option>
+            <option value="REJECTED">Rejected</option>
+          </select>
+          <input id="ev-note" type="text" placeholder="Note / Interview date" />
+          <button type="submit" class="btn primary sm">Add Status Update</button>
+        </form>
+        <div id="events-list" class="events-list">
+          <div class="empty">No status updates logged yet.</div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="app.js"></script>
+</body>
+</html>
